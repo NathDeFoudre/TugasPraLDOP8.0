@@ -1,0 +1,57 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: skyblue;
+    padding: 10px;
+    z-index: 100;
+    position: stickys;
+}
+
+a {
+    text-decoration: none;
+}
+
+.nav-kiri {
+    font-size: 30;
+    background-color: reds;
+}
+
+.nav-kanan {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.home {
+    background-color: salmon;
+    color: white;
+    display: flex;
+    flex-direction: row;
+}
+
+.home-kiri, .home-kiri {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pas-foto {
+    margin: 20px auto;
+    display: flex;
+    width: 30%;
+}
+
+footer {
+    padding: 5px;
+    display: flex;  
+    color: white;
+    justify-content: center;
+    background-color: gray;
+    align-items: center;
+}
